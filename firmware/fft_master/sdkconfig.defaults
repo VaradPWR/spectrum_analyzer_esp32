@@ -1,0 +1,3 @@
+# Preserve tested ESP32 #1 (FFT Master) configuration
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_DSP_OPTIMIZED=y

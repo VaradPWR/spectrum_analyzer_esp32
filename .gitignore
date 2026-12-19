@@ -1,0 +1,21 @@
+# ESP-IDF build outputs and generated configuration
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+
+# C/C++ language server caches
+.cache/
+compile_commands.json
+
+# IDE and editor files
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
